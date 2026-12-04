@@ -28,3 +28,11 @@ body{
 @view-transition {
   navigation: auto;
 }
+
+/* Hide the scrollbar so it doesn't steal width and knock grid lines out of line */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
