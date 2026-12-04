@@ -1614,9 +1614,11 @@ body {
   }
 }
 
-.no-scrollbar {
+/* Hide scrollbars site-wide so they never steal width and knock grid lines out of line.
+   Areas still scroll with trackpad, wheel, touch and keyboard. */
+* {
   scrollbar-width: none;
 }
-.no-scrollbar::-webkit-scrollbar {
+*::-webkit-scrollbar {
   display: none;
 }

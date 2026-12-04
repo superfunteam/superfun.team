@@ -29,10 +29,11 @@ body{
   navigation: auto;
 }
 
-/* Hide the scrollbar so it doesn't steal width and knock grid lines out of line */
-.no-scrollbar {
+/* Hide scrollbars site-wide so they never steal width and knock grid lines out of line.
+   Areas still scroll with trackpad, wheel, touch and keyboard. */
+* {
   scrollbar-width: none;
 }
-.no-scrollbar::-webkit-scrollbar {
+*::-webkit-scrollbar {
   display: none;
 }
